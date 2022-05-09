@@ -6,9 +6,9 @@ where username is your KU username and your password is your KU password (not IT
 
 To access these other testbed machines, you must have already established connection to Veritas. Within the Veritas connection type:
 
-`ssh username@honesty.ittc.ku.edu`
+`ssh username@IPaddress`
 
-This command will grant you access to the virtual host Honesty. To connect to other devices, simply replace `honesty` with whatever other device name you want. Again, replace username with your username and use your KU password to login.
+This command will grant you access to the virtual host with the specified `IPaddress`. The IP addresses are found in the `Network Layout` section of the README.txt within Veritas. Again, replace username with your username and use your KU password to login.
 
 To terminate the connection, type:
 
