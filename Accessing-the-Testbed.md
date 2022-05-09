@@ -2,7 +2,7 @@ The first step in accessing the test bed is connecting to the head node, Veritas
 
 `ssh username@veritas.ittc.ku.edu` 
 
-where username is your KU username and your password is your KU password (not ITTC password). On connected, you will have access to a `README.txt` which explains the layout of the testbed. This includes the names and IP addresses of virtual hosts, TPMs, and other devices. 
+where username is your KU username and your password is your KU password (not ITTC password). Once connected, you will have access to a `README.txt` which explains the layout of the testbed. This includes the names and IP addresses of virtual hosts, TPMs, and other devices. 
 
 To access these other testbed machines, you must have already established connection to Veritas. Within the Veritas connection type:
 
