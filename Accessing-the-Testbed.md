@@ -3,6 +3,7 @@ The first step in accessing the test bed is connecting to the head node, Veritas
 `ssh username@veritas.ittc.ku.edu` 
 
 where username is your KU username and your password is your KU password (not ITTC password).
+
 Things to NOTE:  
 1. You must be on a KU network or VPN in order to connect.
 1. Use your alpha-numeric ku-id as username.
