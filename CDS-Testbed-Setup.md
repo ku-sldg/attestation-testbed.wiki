@@ -250,9 +250,10 @@ TODO: (check on this) It may be required that the host machine have a TPM
 
    - For our policy, we are only checking files that get opened for execution that are owned by uid 1000 (the demo user).
 
-     - To make sure the default `appraise_tcb` policy is satisifed (even though this may not be necessary since it is only used early in boot), do `sudo find / -fstype ext4 -type f -uid 0 -exec evmctl ima_hash '{}' \;`
+     - To make sure the default `appraise_tcb` policy is satisifed (even though this may not be necessary since it is only used early in boot), do `sudo find / -fstype xfs -type f -uid 0 -exec evmctl ima_hash '{}' \;`
      - ~~**For hashing files**, the following command will find all executables recursively from the current directory (home in our case) owned by the demo user and add IMA hashes:
        `sudo find . -xdev -type f -executable -uid 1000 -exec evmctl ima_hash '{}' \;`. Note: This is sufficient for our policy, but not for others.~~
+<!-- TODO: replace `evmctl ima_hash` with `evmctl sign --imasig` probably -->
 
        Using hashing is **not** permitted by our policy, but for certain policies would be viable.
        We do not allow hashing, because our policy allows reading files, but not executing them. However, if the file changes then it can be re-read (and thus re-hashed) which would defeat the protections we want IMA to enforce.
